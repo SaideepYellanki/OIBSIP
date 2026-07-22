@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galaxy S24 Ultra | Samsung US (Pure HTML5 & CSS3)</title>
+    <meta name="description" content="Welcome to the era of mobile AI. Galaxy S24 Ultra built with pure HTML5 and CSS3 without JavaScript.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom Pure CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Top Announcement Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <span><i class="fa-solid fa-gift text-cyan"></i> Get up to $750 trade-in credit or $150 Samsung Credit on Galaxy S24 Ultra.</span>
+            <a href="#preorder" class="top-bar-link">Learn More <i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+    </div>
+
+    <!-- Fixed/Sticky Header Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="brand-logo">
+                <span class="samsung-text">SAMSUNG</span>
+                <span class="product-subbrand">Galaxy S24 Ultra</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#overview" class="nav-link">Overview</a>
+                <a href="#color-studio" class="nav-link">Color Studio</a>
+                <a href="#galaxy-ai" class="nav-link">Galaxy AI</a>
+                <a href="#camera" class="nav-link">Camera</a>
+                <a href="#performance" class="nav-link">Performance</a>
+                <a href="#specs" class="nav-link">Specs</a>
+            </nav>
+
+            <div class="nav-cta-group">
+                <a href="#preorder" class="btn btn-buy">Buy Now</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Wrapper -->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section id="overview" class="hero-section">
+            <div class="hero-bg-glow"></div>
+            <div class="container hero-container">
+                <div class="hero-header text-center">
+                    <span class="eyebrow-tag"><i class="fa-solid fa-sparkles"></i> Epic, just like that</span>
+                    <h1 class="hero-headline">Galaxy AI <span class="text-gradient">is here</span></h1>
+                    <p class="hero-subheadline">
+                        Unleash whole new levels of creativity, productivity, and possibility — starting with the most important device in your life. Your phone.
+                    </p>
+                    <div class="hero-cta-buttons">
+                        <a href="#preorder" class="btn btn-primary btn-large">
+                            <i class="fa-solid fa-cart-shopping"></i> Pre-Order From $549.99
+                        </a>
+                        <a href="#color-studio" class="btn btn-secondary btn-large">
+                            <i class="fa-solid fa-palette"></i> Explore Pure CSS Colors
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image-wrapper">
+                    <img src="assets/s24_gray.jpg" alt="Samsung Galaxy S24 Ultra Titanium Gray" class="hero-phone-img">
+                    <div class="floating-spec-pill pill-left">
+                        <i class="fa-solid fa-shield-halved text-cyan"></i>
+                        <div>
+                            <strong>Titanium Armor</strong>
+                            <span>Grade 2 Shielding Frame</span>
+                        </div>
+                    </div>
+                    <div class="floating-spec-pill pill-right">
+                        <i class="fa-solid fa-camera text-purple"></i>
+                        <div>
+                            <strong>200MP ProVisual</strong>
+                            <span>AI-powered ISP engine</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PURE CSS COLOR & ANGLE STUDIO SECTION (0% JS REQUIRED) -->
+        <section id="color-studio" class="section color-studio-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge"><i class="fa-solid fa-palette"></i> Pure CSS Color Picker</span>
+                    <h2 class="section-title">Choose Your <span class="text-gradient">Titanium Finish</span></h2>
+                    <p class="section-subtitle">Select a colorway below. The phone display updates instantly using pure HTML & CSS radio controls.</p>
+                </div>
+
+                <div class="pure-css-studio-card glass-card">
+                    
+                    <!-- Hidden Pure CSS Radio Inputs -->
+                    <input type="radio" name="cssColorSelect" id="radio-gray" class="css-radio-input" checked>
+                    <input type="radio" name="cssColorSelect" id="radio-violet" class="css-radio-input">
+                    <input type="radio" name="cssColorSelect" id="radio-yellow" class="css-radio-input">
+                    <input type="radio" name="cssColorSelect" id="radio-black" class="css-radio-input">
+
+                    <div class="studio-grid">
+                        
+                        <!-- Phone Stage (Pure CSS Display Swapping) -->
+                        <div class="phone-stage">
+                            <img src="assets/s24_gray.jpg" alt="Titanium Gray View" class="stage-img img-gray">
+                            <img src="assets/s24_violet.jpg" alt="Titanium Violet View" class="stage-img img-violet">
+                            <img src="assets/s24_yellow.jpg" alt="Titanium Yellow View" class="stage-img img-yellow">
+                            <img src="assets/s24_black.jpg" alt="Onyx Black View" class="stage-img img-black">
+                        </div>
+
+                        <!-- Pure CSS Controls & Color Swatch Labels -->
+                        <div class="studio-controls-panel">
+                            
+                            <!-- Pure CSS Dynamic Title & Description -->
+                            <div class="color-text-box box-gray">
+                                <h3 class="color-title text-cyan">Titanium Gray</h3>
+                                <p class="color-desc">An elegant neutral metallic tone inspired by raw Earth minerals and refined titanium alloys.</p>
+                            </div>
+                            <div class="color-text-box box-violet">
+                                <h3 class="color-title text-purple">Titanium Violet</h3>
+                                <p class="color-desc">A bold, sophisticated deep purple hue crafted with anti-reflective satin metal coating.</p>
+                            </div>
+                            <div class="color-text-box box-yellow">
+                                <h3 class="color-title text-yellow">Titanium Yellow</h3>
+                                <p class="color-desc">A warm, radiant amber gold finish highlighting the sleek precision of the titanium frame.</p>
+                            </div>
+                            <div class="color-text-box box-black">
+                                <h3 class="color-title text-white">Onyx Black</h3>
+                                <p class="color-desc">A timeless dark obsidian matte finish engineered for understated elegance.</p>
+                            </div>
+
+                            <!-- Swatch Labels (Clicking changes CSS radio checked state) -->
+                            <div class="swatches-grid">
+                                <label for="radio-gray" class="swatch-card label-gray">
+                                    <span class="swatch-circle circle-gray"></span>
+                                    <span class="swatch-name">Titanium Gray</span>
+                                </label>
+
+                                <label for="radio-violet" class="swatch-card label-violet">
+                                    <span class="swatch-circle circle-violet"></span>
+                                    <span class="swatch-name">Titanium Violet</span>
+                                </label>
+
+                                <label for="radio-yellow" class="swatch-card label-yellow">
+                                    <span class="swatch-circle circle-yellow"></span>
+                                    <span class="swatch-name">Titanium Yellow</span>
+                                </label>
+
+                                <label for="radio-black" class="swatch-card label-black">
+                                    <span class="swatch-circle circle-black"></span>
+                                    <span class="swatch-name">Onyx Black</span>
+                                </label>
+                            </div>
+
+                            <div class="spec-summary-list">
+                                <div class="spec-row">
+                                    <span>Frame Material:</span>
+                                    <strong>Grade 2 Titanium Armor</strong>
+                                </div>
+                                <div class="spec-row">
+                                    <span>Front Glass:</span>
+                                    <strong>Corning® Gorilla® Armor</strong>
+                                </div>
+                                <div class="spec-row">
+                                    <span>Rating:</span>
+                                    <strong>IP68 Water & Dust Proof</strong>
+                                </div>
+                            </div>
+
+                            <a href="#preorder" class="btn btn-primary btn-block">
+                                Order Selected Colorway
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALAXY AI FEATURES SECTION -->
+        <section id="galaxy-ai" class="section ai-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge"><i class="fa-solid fa-wand-magic-sparkles"></i> Next-Gen Intelligence</span>
+                    <h2 class="section-title">Powered by <span class="text-gradient">Galaxy AI</span></h2>
+                    <p class="section-subtitle">Search like never before, get real-time voice translation on calls, and edit photos with AI magic.</p>
+                </div>
+
+                <div class="ai-features-grid">
+                    <div class="ai-card glass-card">
+                        <div class="ai-card-icon"><i class="fa-solid fa-circle-notch"></i></div>
+                        <h3>Circle to Search</h3>
+                        <p>Search anything on your screen without switching apps. Simply circle an image or text to get instant Google Search results.</p>
+                        <div class="ai-card-footer">Instant Visual Search</div>
+                    </div>
+
+                    <div class="ai-card glass-card">
+                        <div class="ai-card-icon"><i class="fa-solid fa-language"></i></div>
+                        <h3>Live Translate</h3>
+                        <p>Break down language barriers instantly during phone calls. Real-time two-way audio translation directly in your phone app.</p>
+                        <div class="ai-card-footer">13+ Languages Supported</div>
+                    </div>
+
+                    <div class="ai-card glass-card">
+                        <div class="ai-card-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+                        <h3>Generative Edit</h3>
+                        <p>Reframe and retouch photos effortlessly. Move objects, expand canvas backgrounds, and fill details with AI generation.</p>
+                        <div class="ai-card-footer">ProVisual Engine</div>
+                    </div>
+
+                    <div class="ai-card glass-card">
+                        <div class="ai-card-icon"><i class="fa-solid fa-file-lines"></i></div>
+                        <h3>Note Assist</h3>
+                        <p>Format notes into clean, easy-to-read bullet summaries in seconds. Summarize voice recordings into text automatically.</p>
+                        <div class="ai-card-footer">Transcribe & Format AI</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CAMERA SYSTEM SECTION -->
+        <section id="camera" class="section camera-section">
+            <div class="container">
+                <div class="camera-grid">
+                    <div class="camera-content">
+                        <span class="section-badge"><i class="fa-solid fa-camera"></i> 200MP Photography</span>
+                        <h2 class="section-title">Pro-Grade <span class="text-gradient">Camera Specs</span></h2>
+                        <p class="camera-desc">
+                            Capture staggering detail with the highest megapixel count on a smartphone and AI processing. The ProVisual engine recognizes objects — improving color tone, reducing noise, and bringing out micro details.
+                        </p>
+                        
+                        <div class="lens-specs-grid">
+                            <div class="lens-item glass-card">
+                                <span class="lens-mp">200MP</span>
+                                <span class="lens-name">Main Wide Camera</span>
+                                <span class="lens-detail">2x Optical Quality Zoom</span>
+                            </div>
+                            <div class="lens-item glass-card">
+                                <span class="lens-mp">50MP</span>
+                                <span class="lens-name">5x Telephoto</span>
+                                <span class="lens-detail">10x Optical Quality Zoom</span>
+                            </div>
+                            <div class="lens-item glass-card">
+                                <span class="lens-mp">12MP</span>
+                                <span class="lens-name">Ultra-Wide</span>
+                                <span class="lens-detail">120° Field of View</span>
+                            </div>
+                            <div class="lens-item glass-card">
+                                <span class="lens-mp">10MP</span>
+                                <span class="lens-name">3x Telephoto</span>
+                                <span class="lens-detail">Portrait Sensor</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="camera-visual">
+                        <img src="assets/s24_violet.jpg" alt="Galaxy S24 Ultra Camera Module" class="camera-img glass-card">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PERFORMANCE & HARDWARE SECTION -->
+        <section id="performance" class="section performance-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge"><i class="fa-solid fa-microchip"></i> Peak Processing</span>
+                    <h2 class="section-title">Snapdragon® 8 Gen 3 <span class="text-gradient">for Galaxy</span></h2>
+                    <p class="section-subtitle">Faster processing gives you the power you need for seamless gameplay and ray-tracing graphics.</p>
+                </div>
+
+                <div class="perf-cards-grid">
+                    <div class="perf-card glass-card">
+                        <div class="perf-value">+30%</div>
+                        <h4>CPU Speed Upgrade</h4>
+                        <p>Ultra-efficient processing for multi-tasking & AI algorithms.</p>
+                    </div>
+
+                    <div class="perf-card glass-card">
+                        <div class="perf-value">+25%</div>
+                        <h4>NPU Performance</h4>
+                        <p>Dedicated Neural Processing Unit for generative AI tasks.</p>
+                    </div>
+
+                    <div class="perf-card glass-card">
+                        <div class="perf-value">1.9x</div>
+                        <h4>Larger Vapor Chamber</h4>
+                        <p>Liquid cooling system keeps gameplay smooth without overheating.</p>
+                    </div>
+
+                    <div class="perf-card glass-card">
+                        <div class="perf-value">2600 nits</div>
+                        <h4>Peak Brightness</h4>
+                        <p>Dynamic AMOLED 2X for perfect outdoor visibility.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TECHNICAL SPECIFICATIONS TABLE -->
+        <section id="specs" class="section specs-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-badge"><i class="fa-solid fa-sliders"></i> Hardware Summary</span>
+                    <h2 class="section-title">Technical <span class="text-gradient">Specifications</span></h2>
+                </div>
+
+                <div class="specs-table-wrapper glass-card">
+                    <table class="specs-table">
+                        <tbody>
+                            <tr>
+                                <th>Display</th>
+                                <td>6.8" Flat QHD+ Dynamic AMOLED 2X, 1-120Hz Refresh Rate, 2600 nits Peak Brightness</td>
+                            </tr>
+                            <tr>
+                                <th>Processor</th>
+                                <td>Snapdragon® 8 Gen 3 for Galaxy (4nm Mobile Platform)</td>
+                            </tr>
+                            <tr>
+                                <th>Rear Camera</th>
+                                <td>200MP Main + 50MP 5x Telephoto + 12MP Ultra-Wide + 10MP 3x Telephoto</td>
+                            </tr>
+                            <tr>
+                                <th>Battery & Charge</th>
+                                <td>5,000 mAh (typical) | 45W Fast Wired Charging + Fast Wireless 2.0</td>
+                            </tr>
+                            <tr>
+                                <th>Durability</th>
+                                <td>Titanium Frame, Corning® Gorilla® Armor Glass, IP68 Water/Dust Resistance</td>
+                            </tr>
+                            <tr>
+                                <th>Storage Options</th>
+                                <td>256GB / 512GB / 1TB with 12GB RAM</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRE-ORDER CTA SECTION -->
+        <section id="preorder" class="section preorder-section">
+            <div class="container">
+                <div class="preorder-card glass-card text-center">
+                    <span class="section-badge"><i class="fa-solid fa-truck-fast"></i> Free Express Delivery</span>
+                    <h2>Upgrade to Galaxy S24 Ultra Today</h2>
+                    <p>Get up to $750 instant trade-in credit and double your storage on us.</p>
+                    <div class="price-tag">
+                        <span>Starting from</span>
+                        <div class="price-val">$549.99 <small>with eligible trade-in</small></div>
+                    </div>
+                    <div class="preorder-buttons">
+                        <a href="#" class="btn btn-primary btn-large">
+                            <i class="fa-solid fa-bag-shopping"></i> Pre-Order Now
+                        </a>
+                        <a href="tel:18007267864" class="btn btn-secondary btn-large">
+                            <i class="fa-solid fa-phone"></i> Order by Phone
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <span class="footer-logo">SAMSUNG</span>
+                    <p>Copyright © 1995-2026 SAMSUNG All Rights Reserved.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Shop Galaxy</h4>
+                    <ul>
+                        <li><a href="#">Galaxy S24 Ultra</a></li>
+                        <li><a href="#">Galaxy S24+ & S24</a></li>
+                        <li><a href="#">Galaxy Z Fold5</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support & Help</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Order Tracking</a></li>
+                        <li><a href="#">Trade-in Program</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow Samsung</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom text-center">
+                <p>Pure HTML5 & CSS3 Landing Page • Oasis Infobyte (OIBSIP) WebDev Task 1</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
